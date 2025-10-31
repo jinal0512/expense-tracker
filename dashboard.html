@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard - Expense Tracker</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+<div class="container">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>Expense Tracker</h2>
+    <ul>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="analytics.html">Reports</a></li>
+      <li><a href="setting.html">Settings</a></li>
+      <li><a href="login.html">Logout</a></li>
+    </ul>
+  </aside>
+
+  <!-- Main -->
+  <main>
+    <header class="header">
+      <h1>Welcome Back!</h1>
+      <p>Manage your finances smartly.</p>
+    </header>
+
+    <!-- Summary Cards -->
+    <section class="summary">
+      <div class="card total">
+        <h3>Total Balance</h3>
+        <p id="total-balance">0.00</p>
+      </div>
+      <div class="card income">
+        <h3>Total Income</h3>
+        <p id="total-income">0.00</p>
+      </div>
+      <div class="card expense">
+        <h3>Total Expense</h3>
+        <p id="total-expense">0.00</p>
+      </div>
+    </section>
+
+    <!-- Add Expense Form -->
+    <section class="add-expense">
+      <h2>Add New Transaction</h2>
+      <form id="expense-form">
+        <input type="date" id="date" required>
+        <input type="text" id="category" placeholder="Category" required>
+        <input type="text" id="description" placeholder="Description" required>
+        <input type="number" id="amount" placeholder="Amount (+/-)" required>
+        <button type="submit">Add</button>
+      </form>
+    </section>
+
+    <!-- Transactions Table -->
+    <section class="transactions">
+      <h2>Recent Transactions</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Category</th>
+            <th>Description</th>
+            <th>Amount</th>
+          </tr>
+        </thead>
+        <tbody id="transactions-body"></tbody>
+      </table>
+    </section>
+  </main>
+</div>
+<script src="dashboard.js"></script>
+</body>
+</html>
